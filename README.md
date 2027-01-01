@@ -2,9 +2,15 @@
 
 [日本語](README.ja.md)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 <p>
   <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-e85e875f&format=image&theme=github" alt="Visitors" align="middle"></a>
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-e85e875f&format=image" alt="Welcome" align="middle"></a>
+</p>
+
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/navy.webp" width="160" alt="Spare tokens? (idle-agent-hub)"></a>
 </p>
 
 SyncStone, named "Stardustmemoir", is an unofficial tool related to FINAL FANTASY XIV. This extension operates as a standalone Chrome extension designed to export your diary entries from The Lodestone (FINAL FANTASY XIV's official player site) into Markdown format for local storage. Since The Lodestone lacks an export function, the primary goal is to help you back up your precious memories.
@@ -15,12 +21,6 @@ SyncStone, named "Stardustmemoir", is an unofficial tool related to FINAL FANTAS
   <img src="assets/hero.webp" alt="kako-jun">
 </p>
 
-## Screenshots
-
-<p align="center">
-  <img src="assets/screenshot-en.webp" alt="Export in progress" width="400">
-</p>
-
 ## Features
 
 *   **Export Single Article**: Exports the current Lodestone diary article page or diary editing page, including the article title, body, all images (both internal and external), comments, likes, publication date, and tags. It downloads a ZIP file containing the Markdown file and associated images.
@@ -28,6 +28,12 @@ SyncStone, named "Stardustmemoir", is an unofficial tool related to FINAL FANTAS
 *   **Comment Retrieval**: Retrieves the full text of comments associated with articles and includes them in the Markdown files.
 *   **Bulk Image Download**: When exporting all articles, all images from The Lodestone's image management page are pre-downloaded and included in the ZIP file. This prevents duplicate downloads of images referenced across multiple articles and ensures images are displayed correctly when viewed locally.
 *   **Article List Generation**: When exporting all articles, an `index.md` file is generated within the ZIP file, containing links to all exported articles. This file can be conveniently used as a collection of links to your exported articles when opened with Markdown preview-enabled text editors like [Visual Studio Code](https://code.visualstudio.com/).
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshot-en.webp" alt="Export in progress" width="400">
+</p>
 
 ## Installation
 
@@ -130,6 +136,24 @@ It is recommended to open the exported Markdown files with a text editor that su
 *   **Dynamic Timeout Management**: All timeouts are dynamically calculated based on the user's access interval setting to ensure consistent behavior.
 *   **IndexedDB Storage**: Uses IndexedDB for efficient image data management, avoiding Chrome Service Worker memory limitations.
 *   **Streaming ZIP Generation**: Utilizes zip.js for streaming ZIP creation, enabling stable processing of large amounts of image data without memory errors.
+
+## Documentation
+
+- [docs/README.md](docs/README.md) — index of the technical documents (Japanese)
+
+## Contributing
+
+Issues and pull requests are welcome. Contributions are under the MIT License.
+
+## Author
+
+kako-jun — <https://llll-ll.com> / <https://github.com/kako-jun>
+
+## License
+
+[MIT](LICENSE)
+
+Third-party materials (code, fonts, images, data) remain under their own licenses.
 
 <div style="text-align: right; margin-top: 20px;">
   <div style="display: inline-block; vertical-align: middle; margin-right: 20px;">

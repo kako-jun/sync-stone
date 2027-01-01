@@ -1,8 +1,16 @@
 # SyncStone - 星紡のメモワール Chrome 拡張機能
 
+[English](README.md)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 <p>
   <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-e85e875f&format=image&theme=github" alt="Visitors" align="middle"></a>
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-e85e875f&format=image" alt="Welcome" align="middle"></a>
+</p>
+
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/navy.webp" width="160" alt="Spare tokens? (idle-agent-hub)"></a>
 </p>
 
 SyncStone - 星紡（せいぼう）のメモワールは、FINAL FANTASY XIV 関連の非公式ツールです。本拡張機能は、ロドスト（The Lodestone）に投稿された日記を Markdown 形式でローカルにエクスポートするための Chrome 拡張機能です。ロドストの日記にはエクスポート機能がないため、大切な思い出を失わないようにバックアップすることを目的としています。
@@ -13,12 +21,6 @@ SyncStone - 星紡（せいぼう）のメモワールは、FINAL FANTASY XIV �
   <img src="assets/hero.webp" alt="kako-jun">
 </p>
 
-## スクリーンショット
-
-<p align="center">
-  <img src="assets/screenshot-jp.webp" alt="エクスポート中" width="400">
-</p>
-
 ## 機能概要
 
 - **単一記事のエクスポート**: 現在開いているロドストの日記個別記事ページ、または日記編集ページから、記事のタイトル、本文、すべての画像（内部・外部問わず）、コメント、いいね数、公開日時、タグを取得し、Markdown ファイルと画像をまとめた ZIP ファイルとしてダウンロードします。
@@ -26,6 +28,12 @@ SyncStone - 星紡（せいぼう）のメモワールは、FINAL FANTASY XIV �
 - **コメントの取得**: 記事に付随するコメントの本文も取得し、Markdown ファイル内に含めます。
 - **画像の一括ダウンロード**: 全記事エクスポート時、ロドストの画像管理ページからすべての画像を事前にダウンロードし、ZIP ファイルに含めます。これにより、記事内で参照されている画像が重複してダウンロードされることを防ぎ、ローカルでの閲覧時に画像が正しく表示されるようにします。
 - **記事一覧の生成**: 全記事エクスポート時、エクスポートされたすべての記事へのリンクを含む`index.md`ファイルを ZIP ファイル内に生成します。このファイルは、[Visual Studio Code](https://code.visualstudio.com/) などの Markdown プレビュー機能を備えたテキストエディタで開くと、エクスポートされた記事へのリンク集として便利に利用できます。
+
+## スクリーンショット
+
+<p align="center">
+  <img src="assets/screenshot-jp.webp" alt="エクスポート中" width="400">
+</p>
 
 ## インストール方法
 
@@ -133,6 +141,24 @@ SyncStone では、自分以外のプレイヤーの日記も同様の手順で�
 - **動的タイムアウト管理**: すべてのタイムアウトは、ユーザーのアクセス間隔設定に基づいて動的に計算され、一貫した動作を保証します。
 - **IndexedDB ストレージ**: Chrome Service Worker のメモリ制限を回避するため、IndexedDB を使用して効率的な画像データ管理を行います。
 - **ストリーミング ZIP 生成**: zip.js を利用したストリーミング ZIP 作成により、大量の画像データをメモリエラーなしで安定処理できます。
+
+## ドキュメント
+
+- [docs/README.md](docs/README.md) — 技術ドキュメント一覧
+
+## コントリビューション
+
+Issue と Pull Request を歓迎します。コントリビューションは MIT ライセンスで提供されます。
+
+## 作者
+
+kako-jun — <https://llll-ll.com> / <https://github.com/kako-jun>
+
+## ライセンス
+
+[MIT](LICENSE)
+
+サードパーティの素材（コード・フォント・画像・データ）は、それぞれのライセンスに従います。
 
 <div style="text-align: right; margin-top: 20px;">
   <div style="display: inline-block; vertical-align: middle; margin-right: 20px;">
