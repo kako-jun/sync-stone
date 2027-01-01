@@ -1,5 +1,10 @@
 # SyncStone - 星紡のメモワール Chrome 拡張機能
 
+<p>
+  <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-e85e875f&format=image&theme=github" alt="Visitors" align="middle"></a>
+  <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-e85e875f&format=image" alt="Welcome" align="middle"></a>
+</p>
+
 SyncStone - 星紡（せいぼう）のメモワールは、FINAL FANTASY XIV 関連の非公式ツールです。本拡張機能は、ロドスト（The Lodestone）に投稿された日記を Markdown 形式でローカルにエクスポートするための Chrome 拡張機能です。ロドストの日記にはエクスポート機能がないため、大切な思い出を失わないようにバックアップすることを目的としています。
 
 **対応リージョン**: JP, NA, EU, FR, DE（すべてのロドストリージョン）
